@@ -531,19 +531,19 @@ body {
         border-radius: 0;
     }
 
-    .login-promo-panel {
-        order: 2;
-        padding: 30px 20px;
-    }
+    .register-promo-panel {
+    order: 2;
+    padding: 30px 20px;
+}
 
-    .login-promo-image img {
-        max-height: 220px;
-    }
+    .promo-image img {
+    max-height: 220px;
+}
 
-    .login-promo-content h2 {
-        font-size: 23px;
-        margin-top: 20px;
-    }
+.promo-content h2 {
+    font-size: 23px;
+    margin-top: 20px;
+}
 
 }
 
