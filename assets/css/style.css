@@ -533,7 +533,10 @@ body {
 
     .register-promo-panel {
     order: 2;
-    padding: 30px 20px;
+    position: relative;
+    padding: 0 20px 30px;
+    justify-content: flex-start;
+    min-height: auto;
 }
 
     .promo-image img {
@@ -543,6 +546,20 @@ body {
 .promo-content h2 {
     font-size: 23px;
     margin-top: 20px;
+}
+
+.promo-image {
+    position: relative;
+    width: 100%;
+    height: 260px;
+}
+
+.promo-content {
+    position: relative;
+    width: 100%;
+    margin: -60px auto 0;
+    padding: 22px;
+    z-index: 1;
 }
 
 }
