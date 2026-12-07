@@ -216,61 +216,6 @@
     margin-top: 25px;
 }
 
-/* Registration Mobile Responsiveness */
-@media (max-width: 600px) {
-        .register-layout {
-    display: flex;
-    flex-direction: column;
-    margin: 0 auto;
-}
-
-    .register-form-card {
-        order: 1;
-    }
-
-    .register-promo-panel {
-        order: 2;
-        padding: 30px 20px;
-    }
-
-    .promo-image img {
-    height: 220px;
-    max-height: 220px;
-}
-    .promo-content h2 {
-        font-size: 25px;
-        margin: 10px 0 8px;
-    }
-    .register-container {
-        padding: 20px 12px;
-        align-items: flex-start;
-    }
-
-    .register-form-card {
-        padding: 25px 18px;
-        border-radius: 12px;
-    }
-
-    .register-form-card h1 {
-        font-size: 23px;
-    }
-
-    .register-logo img {
-        width: 190px;
-    }
-
-    .register-image {
-        height: 120px;
-    }
-}
-
-@media (max-width: 360px) {
-    .register-footer {
-        flex-wrap: wrap;
-        font-size: 12px;
-    }
-}
-
 /* Registration Form Messages */
 .register-message {
     display: none;
@@ -482,4 +427,59 @@
     font-weight: 400;
     line-height: 1.5;
     margin: 0;
+}
+
+/* Registration Mobile Responsiveness */
+@media (max-width: 600px) {
+        .register-layout {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+}
+
+    .register-form-card {
+        order: 1;
+    }
+
+    .register-promo-panel {
+        order: 2;
+        padding: 30px 20px;
+    }
+
+    .promo-image img {
+    height: 220px;
+    max-height: 220px;
+}
+    .promo-content h2 {
+        font-size: 25px;
+        margin: 10px 0 8px;
+    }
+    .register-container {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .register-form-card {
+        padding: 25px 18px;
+        border-radius: 12px;
+    }
+
+    .register-form-card h1 {
+        font-size: 23px;
+    }
+
+    .register-logo img {
+        width: 190px;
+    }
+
+    .register-image {
+        height: 120px;
+    }
+}
+
+@media (max-width: 360px) {
+    .register-footer {
+        flex-wrap: wrap;
+        font-size: 12px;
+    }
 }
